@@ -981,5 +981,232 @@ const products = [
     description: "Steel labret featuring a long curved spike.",
     stock: 5
 },
+{
+    id: "bioflex-pigtail-0-8mm-2mm-top",
+    name: "0.8MM PIGTAIL – BIOFLEX – 2MM TOP",
+    price: 50.00,
+    images: ["images/BIOFLEX/0.8MM PIGTAIL – BIOFLEX – 2MM TOP R50.png"],
+    category: "Nose",
+    description: "0.8mm Bioflex pigtail with a 2mm top.",
+    stock: 5
+},
+{
+    id: "bioflex-curved-bar-1-2x10x3-spaced",
+    name: "1.2 X 10 X 3 CURVED BAR – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 10 X 3 CURVED BAR – BIOFLEX R50.00 .png"],
+    category: "Barbell",
+    description: "1.2 x 10 x 3 Bioflex curved bar.",
+    stock: 5
+},
+{
+    id: "bioflex-curved-bar-1-2x10x3",
+    name: "1.2 X 10 X 3 CURVED BAR – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 10 X 3 CURVED BAR – BIOFLEX R50.00.png"],
+    category: "Barbell",
+    description: "1.2 x 10 x 3 Bioflex curved bar.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x10x3",
+    name: "1.2 X 10 X 3 LABRET – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 10 X 3 LABRET – BIOFLEX R50.00.png"],
+    category: "Labret",
+    description: "1.2 x 10 x 3 Bioflex labret.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x6x3",
+    name: "1.2 X 6 X 3 LABRET – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 6 X 3 LABRET – BIOFLEX R50.00 .png"],
+    category: "Labret",
+    description: "1.2 x 6 x 3 Bioflex labret.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x6x5-cross",
+    name: "1.2 X 6 X 5 LABRET – BIOFLEX – CROSS",
+    price: 90.00,
+    images: ["images/BIOFLEX/1.2 X 6 X 5 LABRET – BIOFLEX – CROSS R90.00.png"],
+    category: "Labret",
+    description: "Bioflex labret featuring a cross design.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x8x2-5-crystal",
+    name: "1.2 X 8 X 2.5 LABRET – BIOFLEX – CRYSTAL",
+    price: 90.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 2.5 LABRET – BIOFLEX – CRYSTAL R90.00.png"],
+    category: "Labret",
+    description: "Bioflex labret featuring a crystal design.",
+    stock: 5
+},
+{
+    id: "bioflex-circular-barbell-1-2x8x3",
+    name: "1.2 X 8 X 3 CIRCULAR BARBELL – BIOFLEX",
+    price: null,
+    images: ["images/BIOFLEX/1.2 X 8 X 3 CIRCULAR BARBELL – BIOFLEX.png"],
+    category: "Barbell",
+    description: "1.2 x 8 x 3 Bioflex circular barbell.",
+    stock: 5
+},
+{
+    id: "bioflex-curved-bar-1-2x8x3",
+    name: "1.2 X 8 X 3 CURVED BAR – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 3 CURVED BAR – BIOFLEX R50.00.png"],
+    category: "Barbell",
+    description: "1.2 x 8 x 3 Bioflex curved bar.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x8x3",
+    name: "1.2 X 8 X 3 LABRET – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 3 LABRET – BIOFLEX R50.00.png"],
+    category: "Labret",
+    description: "1.2 x 8 x 3 Bioflex labret.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x8x5-jewelled-flower",
+    name: "1.2 X 8 X 5 LABRET – BIOFLEX – JEWELLED FLOWER",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 5 LABRET – BIOFLEX – JEWELLED FLOWER.png"],
+    category: "Labret",
+    description: "Bioflex labret featuring a jewelled flower design.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x8x5-outline-flower-gold",
+    name: "1.2 X 8 X 5 LABRET – BIOFLEX – OUTLINE FLOWER (GOLD)",
+    price: 90.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 5 LABRET – BIOFLEX – OUTLINE FLOWER (GOLD) R90.00.png"],
+    category: "Labret",
+    description: "Bioflex labret with a gold outline flower design.",
+    stock: 5
+},
+{
+    id: "bioflex-labret-1-2x8x5-outline-flower",
+    name: "1.2 X 8 X 5 LABRET – BIOFLEX – OUTLINE FLOWER",
+    price: 90.00,
+    images: ["images/BIOFLEX/1.2 X 8 X 5 LABRET – BIOFLEX – OUTLINE FLOWER R90.00.png"],
+    category: "Labret",
+    description: "Bioflex labret featuring an outline flower design.",
+    stock: 5
+},
+{
+    id: "bioflex-belly-bar-1-6x10x5-8",
+    name: "1.6 X 10 X 5/8 – BELLY BAR – BIOFLEX",
+    price: 60.00,
+    images: ["images/BIOFLEX/1.6 X 10 X 5_8 – BELLY BAR – BIOFLEX R60.00.png"],
+    category: "Belly",
+    description: "1.6 x 10 x 5/8 Bioflex belly bar.",
+    stock: 5
+},
+{
+    id: "bioflex-straight-bar-1-6x16x5",
+    name: "1.6 X 16 X 5 STRAIGHT BAR – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.6 X 16 X 5 STRAIGHT BAR – BIOFLEX R50.00.png"],
+    category: "Barbell",
+    description: "1.6 x 16 x 5 Bioflex straight bar.",
+    stock: 5
+},
+{
+    id: "bioflex-straight-bar-1-6x19x4",
+    name: "1.6 X 19 X 4 STRAIGHT BAR – BIOFLEX",
+    price: 50.00,
+    images: ["images/BIOFLEX/1.6 X 19 X 4 STRAIGHT BAR – BIOFLEX R50.00.png"],
+    category: "Barbell",
+    description: "1.6 x 19 x 4 Bioflex straight bar.",
+    stock: 5
+},
+{
+    id: "1-2-x-10-double-hinged-silver-titanium",
+    name: "1.2 x 10 Double Hinged Silver Titanium",
+    price: 200.00,
+    images: ["images/Conch/1.2 x 10 Double HInged Silver Titanium R200.00.png"],
+    category: "Conch",
+    description: "1.2mm x 10mm double hinged silver titanium jewellery.",
+    stock: 10
+},
+{
+    id: "1-2-x-8-titanium-gold-curved-barbell",
+    name: "1.2 x 8 Titanium Gold Curved Barbell",
+    price: 150.00,
+    images: ["images/Curved Barbell/1.2 x 8 Titanium Gold Curved Barbell R150.00.png"],
+    category: "Barbell",
+    description: "1.2mm x 8mm titanium gold curved barbell jewellery.",
+    stock: 10
+},
+{
+    id: "1-2-x-8-titanium-silver-curved-barbell",
+    name: "1.2 x 8 Titanium Silver Curved Barbell",
+    price: 150.00,
+    images: ["images/Curved Barbell/1.2 x 8 Titanium Silver Curved Barbell R150.00.png"],
+    category: "Barbell",
+    description: "1.2mm x 8mm titanium silver curved barbell jewellery.",
+    stock: 10
+},
+{
+    id: "1-2-x-10-gold-titanium-dagger-puncture",
+    name: "1.2 x 10 Gold Titanium Dagger Puncture",
+    price: 200.00,
+    images: ["images/Flat/1.2 x 10 Gold Titanium Dagger Puncture R200.00.png"],
+    category: "Labret",
+    description: "1.2mm x 10mm gold titanium dagger puncture jewellery.",
+    stock: 10
+},
+{
+    id: "1-2-x-10-nemearis-3-silver-titanium-labret",
+    name: "1.2 x 10 Nemearis 3 Silver Titanium Labret",
+    price: 180.00,
+    images: ["images/Flat/1.2 x 10 Nemearis 3 Silver Titanium Labret R180.00.png"],
+    category: "Labret",
+    description: "1.2mm x 10mm Nemearis 3 silver titanium labret jewellery.",
+    stock: 10
+},
+{
+    id: "1-4-x-14-silver-titanium-floating-belly",
+    name: "1.4 x 14 Silver Titanium Floating Belly",
+    price: 200.00,
+    images: ["images/Floating Belly/1.4 x 14 - Silver Titanium Floating Belly R200.00.png"],
+    category: "Belly",
+    description: "1.4mm x 14mm silver titanium floating belly jewellery.",
+    stock: 10
+},
+{
+    id: "1-4-x-14-titanium-gold-floating-belly",
+    name: "1.4 x 14 Titanium Gold Floating Belly",
+    price: 200.00,
+    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.00.png"],
+    category: "Belly",
+    description: "1.4mm x 14mm gold titanium floating belly jewellery.",
+    stock: 10
+},
+{
+    id: "1-2-x-10-x-3-gold-titanium-floating-helix-flower",
+    name: "1.2 x 10 x 3 Gold Titanium Floating Helix Flower",
+    price: 220.00,
+    images: [
+        "images/Floating Helix/1.2 x 10 x 3 Gold Titanium Floating Helix Flower R220.00.JPG"
+    ],
+    category: "Labret",
+    description: "Gold titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
+    stock: 10
+},
+{
+    id: "1-2-x-10-x-3-titanium-silver-floating-helix-flower",
+    name: "1.2 x 10 x 3 Titanium Silver Floating Helix Flower",
+    price: 220.00,
+    images: ["images/Floating Helix/1.2 x 10 x 3 -Titanium Silver- Floating Helix Flower R220.00.png"],
+    category: "Labret",
+    description: "Silver titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
+    stock: 10
+},
 
 ];
