@@ -1129,7 +1129,7 @@ const products = [
     id: "1-2-x-10-double-hinged-silver-titanium",
     name: "1.2 x 10 Double Hinged Silver Titanium",
     price: 200.00,
-    images: ["images/Conch/1.2 x 10 Double HInged Silver Titanium R200.00.png"],
+    images: ["images/Conch/1.2 x 10 Double HInged Silver Titanium R200.00 .JPG"],
     category: "Conch",
     description: "1.2mm x 10mm double hinged silver titanium jewellery.",
     stock: 10
@@ -1156,7 +1156,7 @@ const products = [
     id: "1-2-x-10-gold-titanium-dagger-puncture",
     name: "1.2 x 10 Gold Titanium Dagger Puncture",
     price: 200.00,
-    images: ["images/Flat/1.2 x 10 Gold Titanium Dagger Puncture R200.00.png"],
+    images: ["images/Flat/1.2 x 10 Gold Titanium Dagger Puncture R200.AVIF"],
     category: "Labret",
     description: "1.2mm x 10mm gold titanium dagger puncture jewellery.",
     stock: 10
@@ -1165,7 +1165,7 @@ const products = [
     id: "1-2-x-10-nemearis-3-silver-titanium-labret",
     name: "1.2 x 10 Nemearis 3 Silver Titanium Labret",
     price: 180.00,
-    images: ["images/Flat/1.2 x 10 Nemearis 3 Silver Titanium Labret R180.00.png"],
+    images: ["images/Flat/1.2 x 10 Nemearis  3 Silver Titanium Labret R180.00.PNG"],
     category: "Labret",
     description: "1.2mm x 10mm Nemearis 3 silver titanium labret jewellery.",
     stock: 10
@@ -1174,7 +1174,7 @@ const products = [
     id: "1-4-x-14-silver-titanium-floating-belly",
     name: "1.4 x 14 Silver Titanium Floating Belly",
     price: 200.00,
-    images: ["images/Floating Belly/1.4 x 14 - Silver Titanium Floating Belly R200.00.png"],
+    images: ["images/Floating Belly/1.4 x 14 - Silver Titanium Floating Belly R200.WEBP"],
     category: "Belly",
     description: "1.4mm x 14mm silver titanium floating belly jewellery.",
     stock: 10
@@ -1183,7 +1183,7 @@ const products = [
     id: "1-4-x-14-titanium-gold-floating-belly",
     name: "1.4 x 14 Titanium Gold Floating Belly",
     price: 200.00,
-    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.00.png"],
+    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.JPG"],
     category: "Belly",
     description: "1.4mm x 14mm gold titanium floating belly jewellery.",
     stock: 10
@@ -1208,5 +1208,7 @@ const products = [
     description: "Silver titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
     stock: 10
 },
+
+
 
 ];
