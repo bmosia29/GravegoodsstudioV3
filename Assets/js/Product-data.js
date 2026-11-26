@@ -1129,7 +1129,7 @@ const products = [
     id: "1-2-x-10-double-hinged-silver-titanium",
     name: "1.2 x 10 Double Hinged Silver Titanium",
     price: 200.00,
-    images: ["images/Conch/1.2 x 10 Double HInged Silver Titanium R200.00 .JPG"],
+    images: ["images/Conch/1.2 x 10 Double Hinged Silver Titanium R200.00.png"],
     category: "Conch",
     description: "1.2mm x 10mm double hinged silver titanium jewellery.",
     stock: 10
