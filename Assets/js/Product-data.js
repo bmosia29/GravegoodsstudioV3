@@ -1165,7 +1165,7 @@ const products = [
     id: "1-2-x-10-nemearis-3-silver-titanium-labret",
     name: "1.2 x 10 Nemearis 3 Silver Titanium Labret",
     price: 180.00,
-    images: ["images/Flat/1.2 x 10 Nemearis  3 Silver Titanium Labret R180.00.PNG"],
+    images: ["images/Flat/1.2 x 10 Nemearis  3 Silver Titanium Labret R180.00.jpg"],
     category: "Labret",
     description: "1.2mm x 10mm Nemearis 3 silver titanium labret jewellery.",
     stock: 10
@@ -1183,7 +1183,7 @@ const products = [
     id: "1-4-x-14-titanium-gold-floating-belly",
     name: "1.4 x 14 Titanium Gold Floating Belly",
     price: 200.00,
-    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.JPG"],
+    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.jpg"],
     category: "Belly",
     description: "1.4mm x 14mm gold titanium floating belly jewellery.",
     stock: 10
@@ -1193,7 +1193,7 @@ const products = [
     name: "1.2 x 10 x 3 Gold Titanium Floating Helix Flower",
     price: 220.00,
     images: [
-        "images/Floating Helix/1.2 x 10 x 3 Gold Titanium Floating Helix Flower R220.00.JPG"
+        "images/Floating Helix/1.2 x 10 x 3 Gold Titanium Floating Helix Flower R220.00.jpg"
     ],
     category: "Labret",
     description: "Gold titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
@@ -1203,7 +1203,7 @@ const products = [
     id: "1-2-x-10-x-3-titanium-silver-floating-helix-flower",
     name: "1.2 x 10 x 3 Titanium Silver Floating Helix Flower",
     price: 220.00,
-    images: ["images/Floating Helix/1.2 x 10 x 3 -Titanium Silver- Floating Helix Flower R220.00.png"],
+    images: ["images/Floating Helix/1.2 x 10 x 3 -Titanium Silver- Floating Helix Flower R220.00.jpg"],
     category: "Labret",
     description: "Silver titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
     stock: 10
