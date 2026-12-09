@@ -408,7 +408,7 @@ body {
     font-size: clamp(3rem, 7vw, 6.5rem);
     font-weight: 700;
     display: block;
-    font-family: 'UnifrakturCook', 'Impact', 'Arial Black', sans-serif;
+    font-family: 'Impact', 'Arial Black', sans-serif;
     letter-spacing: 1px;
     line-height: 0.95;
     margin-bottom: 0.5rem;
