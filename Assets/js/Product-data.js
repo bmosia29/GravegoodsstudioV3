@@ -1183,7 +1183,7 @@ const products = [
     id: "1-4-x-14-titanium-gold-floating-belly",
     name: "1.4 x 14 Titanium Gold Floating Belly",
     price: 200.00,
-    images: ["images/Floating Belly/1.4 x 14 Titanium Gold Floating Belly R200.jpg"],
+    images: ["images/Floating Belly/1.4 x 1.4 TITANUIM GOLD FLOATING BELLY.jpeg"],
     category: "Belly",
     description: "1.4mm x 14mm gold titanium floating belly jewellery.",
     stock: 10
@@ -1193,7 +1193,7 @@ const products = [
     name: "1.2 x 10 x 3 Gold Titanium Floating Helix Flower",
     price: 220.00,
     images: [
-        "images/Floating Helix/1.2 x 10 x 3 Gold Titanium Floating Helix Flower R220.00.jpg"
+        "images/Floating Helix/1.2 x 10 x 3 Gold Titanuim Floating HELIX Flower.jpeg"
     ],
     category: "Labret",
     description: "Gold titanium floating helix flower jewellery, 1.2mm x 10mm x 3mm.",
